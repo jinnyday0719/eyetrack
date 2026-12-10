@@ -31,7 +31,7 @@
 
 ## 가중치와 데모
 
-가중치 파일은 [GitHub Releases](https://github.com/jinnyday0719/eyetrack/releases)에서 받는 구성을 사용한다. `cuset.pth`는 PyTorch 가중치이고 `custom_model.onnx`는 추론용이다.
+`cuset.pth`는 PyTorch 가중치이고 `custom_model.onnx`는 추론용이다. 현재 저장소에는 모델 정의와 학습 자료가 공개돼 있다. 아래 데모를 실행하려면 ONNX 가중치와 입력 영상 두 개가 필요하다.
 
 1. `custom_model.onnx`를 `model/custom_model.onnx`에 둔다.
 2. 같은 시점에 촬영한 왼눈·오른눈 영상을 `videos/left.mp4`와 `videos/right.mp4`에 둔다. 데모 입력 영상은 직접 준비한다.
