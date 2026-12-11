@@ -34,8 +34,7 @@
 [PyTorch 가중치](model/cuset.pth.zip)와 [데모용 ONNX 모델](model/custom_model.onnx.zip)은 `model/` 폴더에 ZIP으로 들어 있다.
 
 1. 저장소 루트에서 `python -m zipfile -e model/custom_model.onnx.zip model/`을 실행해 ONNX 모델을 푼다.
-2. 같은 시점에 촬영한 왼눈·오른눈 영상을 `videos/left.mp4`와 `videos/right.mp4`에 둔다. 데모 입력 영상은 직접 준비한다.
-3. 저장소 루트에서 실행한다.
+2. 저장소 루트에서 아래 명령을 실행한다. 데모는 함께 제공된 [왼눈 영상](videos/left.mp4)과 [오른눈 영상](videos/right.mp4)을 읽는다.
 
    ```sh
    python -m pip install -r requirements.txt
