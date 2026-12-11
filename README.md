@@ -31,9 +31,9 @@
 
 ## 가중치와 데모
 
-`cuset.pth`는 PyTorch 가중치이고 `custom_model.onnx`는 추론용이다. 현재 저장소에는 모델 정의와 학습 자료가 공개돼 있다. 아래 데모를 실행하려면 ONNX 가중치와 입력 영상 두 개가 필요하다.
+[PyTorch 가중치](model/cuset.pth.zip)와 [데모용 ONNX 모델](model/custom_model.onnx.zip)은 `model/` 폴더에 ZIP으로 들어 있다.
 
-1. `custom_model.onnx`를 `model/custom_model.onnx`에 둔다.
+1. 저장소 루트에서 `python -m zipfile -e model/custom_model.onnx.zip model/`을 실행해 ONNX 모델을 푼다.
 2. 같은 시점에 촬영한 왼눈·오른눈 영상을 `videos/left.mp4`와 `videos/right.mp4`에 둔다. 데모 입력 영상은 직접 준비한다.
 3. 저장소 루트에서 실행한다.
 
@@ -44,7 +44,7 @@
 
 `main.py`는 좌우 눈의 랜드마크를 그린 뒤 보정, 깜빡임 처리, One Euro Filter를 적용해 시선 방향을 하나의 점으로 표시한다. `Space`는 일시정지, `Q`는 종료다. `Z/X/C/V/B`로 중앙·위·아래·왼쪽·오른쪽을 보정한다. `A/S/D`로 눈을 보통으로 뜬 상태·감은 상태·크게 뜬 상태를 기록한다.
 
-PyTorch에서 가중치를 불러오려면 `torch`를 설치하고 아래처럼 사용한다.
+PyTorch에서 가중치를 불러오려면 저장소 루트에서 `python -m zipfile -e model/cuset.pth.zip model/`로 압축을 풀고 `torch`를 설치한 뒤 아래처럼 사용한다.
 
 ```python
 import torch
